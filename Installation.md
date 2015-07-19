@@ -11,7 +11,7 @@
 2. Save the ZIP to SD card & reboot to recovery
 3. If coming from a different ROM, do factory reset
 4. Install the ZIP
-5. Optional: Install [Google Apps](https://basketbuild.com/devs/LegacyHuawei/gapps)
+5. Optional: Install [Google Apps](https://github.com/cgapps/vendor_google/tree/builds/arm)
 6. Reboot (first boot will take quite some time)
 
 ##Updating
