@@ -1,3 +1,4 @@
+```
 ===================================
 Since Fri Jun 12 16:26:00 EEST 2015
 ===================================
@@ -1340,3 +1341,5 @@ c8b2fba Automatic translation import
 project vendor/huawei/
 44e9e96 u8800: Update wifi module
 ab6e65d u8800: Update wifi module
+
+```
