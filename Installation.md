@@ -3,7 +3,7 @@
     * U8800 - 404020 (after installing 2.3 firmware)
     * U8800PRO - 404029 (after installing 4.0 firmware)
     * U8860 - 404029 (after installing 4.0 firmware)
-* Latest LVM compatible recovery (TWRP recovery found in [Files/Recoveries](https://sourceforge.net/projects/legacyhuawei/files/Recoveries/) is preferred)
+* Latest LVM compatible recovery from [BasketBuild](https://basketbuild.com/devs/LegacyHuawei)
 * Strongly recommended (to make sure you have enough space on /data and /system): [BlePart-LVM](https://basketbuild.com/devs/LegacyHuawei/partitions)
 
 ##Installation
